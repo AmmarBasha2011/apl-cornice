@@ -1,20 +1,20 @@
 {
-  "name": "cornice",
-  "package": "cornice",
-  "version": "1.0.0",
-  "title": "مكتبة cornice — مكتبة cornice للغة APL للغة APL",
-  "description": "مكتبة cornice للغة APL. كلمات عربية للغة APL تلف حزمة cornice.",
-  "entry": "cornice_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "cornice"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "cornice"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-cornice"
+ "name": "cornice",
+ "package": "cornice",
+ "version": "1.0.0",
+ "title": "مكتبة cornice للغة APL",
+ "description": "مكتبة cornice للغة APL. كلمات عربية للغة APL تلف حزمة cornice.",
+ "entry": "cornice_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "cornice"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "cornice"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-cornice"
 }
