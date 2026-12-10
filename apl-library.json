@@ -3,7 +3,7 @@
  "package": "cornice",
  "version": "1.0.0",
  "title": "مكتبة cornice للغة APL",
- "description": "مكتبة cornice للغة APL. كلمات عربية للغة APL تلف حزمة cornice.",
+ "description": "تعريف خدمات ويب في Pyramid بأسماء عربية: المرشحات، وترويسات الأمان، ومعالجة الطلبات.",
  "entry": "cornice_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
